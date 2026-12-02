@@ -14,7 +14,7 @@ We use the [PAMAP2 Physical Activity Monitoring dataset](https://archive.ics.uci
 
 | Item | Version / Details |
 |---|---|
-| Python | 3.14 |
+| Python | Python ≥ 3.12 |
 | Environment | Jupyter notebooks (`ipykernel` >= 7.4), managed with `uv` |
 | pandas | >= 3.0 |
 | numpy | >= 2.5 |
@@ -23,7 +23,7 @@ We use the [PAMAP2 Physical Activity Monitoring dataset](https://archive.ics.uci
 | seaborn | latest |
 | PyTorch (`torch`) | >= 2.14 |
 | Other | joblib >= 1.6, nbformat |
-| Operating system | macOS 15 (Sequoia) |
+| Operating system | macOS 15 (Sequoia), Student 2 - WSL |
 
 To set up the environment:
 
