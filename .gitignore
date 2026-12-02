@@ -6,3 +6,4 @@ reproduced_data/
 *.parquet
 .DS_Store
 .ipynb_checkpoints/
+.venv/
