@@ -1,0 +1,13 @@
+activity,Random Forest,Gradient Boosting
+ascending_stairs,0.3881,0.1747
+cycling,0.7102,0.7067
+descending_stairs,0.3283,0.3496
+ironing,0.7604,0.5263
+lying,0.9402,0.7134
+nordic_walking,0.4762,0.3134
+rope_jumping,0.4345,0.2614
+running,0.5945,0.3945
+sitting,0.7354,0.4508
+standing,0.4438,0.3683
+vacuum_cleaning,0.4783,0.2321
+walking,0.6035,0.4511
