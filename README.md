@@ -40,7 +40,6 @@ DS4021-Final-Project/
 ├── README.md                      # This file
 ├── final_report.pdf               # 1–2 page final report (to be added)
 ├── requirements.txt               # Python package requirements
-├── data_preparation.ipynb         # Downsampling and participant-level train/reporting split
 ├── Data/
 │   ├── split_info.json            # Participants and row counts for each split
 │   ├── training_set/              # Used for EDA, model selection, and CV
@@ -55,6 +54,7 @@ DS4021-Final-Project/
 │       ├── subject103.csv.gz
 │       └── subject104.csv.gz
 ├── NOTEBOOKS/
+|    ├── data_preparation.ipynb         # Downsampling and participant-level train/reporting split
 │   ├── descriptive_analysis.ipynb # Exploratory visualizations and summary statistics (training set only)
 │   ├── linear_and_svm.ipynb       # Student 1: linear model and SVM
 │   ├── bagging_and_boosting.ipynb # Student 2: Random Forest (bagging) and HistGradientBoosting(boosting)
