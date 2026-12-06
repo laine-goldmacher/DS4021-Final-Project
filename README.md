@@ -54,7 +54,7 @@ DS4021-Final-Project/
 │       ├── subject103.csv.gz
 │       └── subject104.csv.gz
 ├── NOTEBOOKS/
-|    ├── data_preparation.ipynb         # Downsampling and participant-level train/reporting split
+|   ├── data_preparation.ipynb         # Downsampling and participant-level train/reporting split
 │   ├── descriptive_analysis.ipynb # Exploratory visualizations and summary statistics (training set only)
 │   ├── linear_and_svm.ipynb       # Student 1: linear model and SVM
 │   ├── bagging_and_boosting.ipynb # Student 2: Random Forest (bagging) and HistGradientBoosting(boosting)
