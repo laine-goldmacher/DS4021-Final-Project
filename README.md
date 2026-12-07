@@ -80,4 +80,4 @@ The raw PAMAP2 files (`PAMAP2_Dataset/`) are excluded from the repository via `.
 |---|---|---|
 | Laine Goldmacher (Student 1) | Linear model and SVM | `NOTEBOOKS/linear_and_svm.ipynb` |
 | Ashley Qin (Student 2) | Bagging and boosting | `NOTEBOOKS/bagging_and_boosting.ipynb` |
-| Max Magrill (Student 3) | Neural network | `NOTEBOOKS/neural_networks.ipynb` |
+| Max Magrill (Student 3) | Neural network | `NOTEBOOKS/neural_networks.ipynb`, `NOTEBOOKS/final_evaluation.ipynb` |
