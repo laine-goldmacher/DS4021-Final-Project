@@ -38,7 +38,7 @@ uv pip install -r requirements.txt
 ```
 DS4021-Final-Project/
 ├── README.md                      # This file
-├── final_report.pdf               # 1–2 page final report (to be added)
+├── final_report.pdf               # 1–2 page final report
 ├── requirements.txt               # Python package requirements
 ├── Data/
 │   ├── split_info.json            # Participants and row counts for each split
